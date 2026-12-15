@@ -25,11 +25,13 @@ body {
     cursor: pointer;
     transition: background-color 0.4s;
     transition: color 0.4s;
+    transition: transform 0.25s;
 
 
 }
 
 .button-1:hover {
+    transform: scale(1.05);
     background-color: rgb(231, 231, 231);
     color: rgb(22, 22, 22);
 }
@@ -47,9 +49,11 @@ body {
     color: rgb(231, 231, 231);
     transition: background-color 0.4s;
     transition: color 0.4s;
+    transition: transform 0.25s;
 }
 
 .input-text-1:focus {
+    transform: scale(1.15);
     background-color: rgb(231, 231, 231);
     color: rgb(22, 22, 22);
 }
@@ -63,5 +67,6 @@ body {
 }
 
 a {
+
     color: rgb(231, 231, 231);
 }
