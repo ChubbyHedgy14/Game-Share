@@ -10,11 +10,17 @@
 
 <body>
     <button class="button-1" id="profile-button">Profile</button>
+    <button class="button-1" id="games-button">Games</button>
     <script>
         const profile_button = document.getElementById("profile-button");
 
         profile_button.addEventListener('click', function () {
             window.location.href = "profile.html"
+        });
+        const games_button = document.getElementById("games-button");
+
+        games_button.addEventListener('click', function () {
+            window.location.href = "games.html"
         });
     </script>
 </body>
